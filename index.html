@@ -1,68 +1,52 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <!-- ====== BASIC ====== -->
+    <!-- ===== BASIC ===== -->
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <!-- ✍️ EDIT: Title & Description -->
     <title>Ana McCullagh — Software Engineer (Back End)</title>
-    <meta
-      name="description"
-      content="Ana McCullagh — Software Engineer focused on back end, systems and security. Portfolio, projects, résumé, and contact."
-    />
-
-    <!-- Robots / Indexing -->
+    <meta name="description" content="Ana McCullagh — Software Engineer focused on back end, systems and security. Portfolio, projects, résumé, and contact." />
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <meta name="theme-color" content="#0b1220" />
 
-    <!-- Canonical -->
-    <!-- ✍️ EDIT: your live domain once deployed -->
-    <link rel="canonical" href="https://anamccullagh.com/" />
+    <!-- Canonical for current deploy -->
+    <link rel="canonical" href="https://ana-portfolio-chi.vercel.app/" />
 
-    <!-- ====== MULTI-LANGUAGE SEO ====== -->
-    <!-- ✍️ EDIT: keep en as default; set your real URLs for pt/es -->
-    <link rel="alternate" href="https://anamccullagh.com/" hreflang="en" />
-    <link rel="alternate" href="https://anamccullagh.com/pt/" hreflang="pt-BR" />
-    <link rel="alternate" href="https://anamccullagh.com/es/" hreflang="es" />
-    <link rel="alternate" href="https://anamccullagh.com/" hreflang="x-default" />
+    <!-- ===== Multilanguage SEO (keep en as default; adjust if you add routed versions) ===== -->
+    <link rel="alternate" href="https://ana-portfolio-chi.vercel.app/" hreflang="en" />
+    <link rel="alternate" href="https://ana-portfolio-chi.vercel.app/pt/" hreflang="pt-BR" />
+    <link rel="alternate" href="https://ana-portfolio-chi.vercel.app/es/" hreflang="es" />
+    <link rel="alternate" href="https://ana-portfolio-chi.vercel.app/" hreflang="x-default" />
 
-    <!-- ====== OPEN GRAPH (LinkedIn, Slack, etc.) ====== -->
-    <!-- ✍️ EDIT: og:image path -->
+    <!-- ===== Open Graph / Twitter ===== -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Ana McCullagh" />
     <meta property="og:title" content="Ana McCullagh — Software Engineer (Back End)" />
     <meta property="og:description" content="Scalable, secure, user-focused back-end systems." />
-    <meta property="og:url" content="https://anamccullagh.com/" />
-    <meta property="og:image" content="https://anamccullagh.com/og-image.png" />
+    <meta property="og:url" content="https://ana-portfolio-chi.vercel.app/" />
+    <meta property="og:image" content="https://ana-portfolio-chi.vercel.app/og-image.png" />
     <meta property="og:image:alt" content="Ana McCullagh — Portfolio preview" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-
-    <!-- ====== TWITTER CARD ====== -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Ana McCullagh — Software Engineer (Back End)" />
     <meta name="twitter:description" content="Scalable, secure, user-focused back-end systems." />
-    <meta name="twitter:image" content="https://anamccullagh.com/og-image.png" />
+    <meta name="twitter:image" content="https://ana-portfolio-chi.vercel.app/og-image.png" />
 
-    <!-- ====== FAVICONS ====== -->
-    <!-- Place your icons in /public for Vite -->
-    <link rel="icon" href="/favicon.ico" sizes="any" />
-    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <link rel="manifest" href="/site.webmanifest" />
+    <!-- ===== Icons & Manifest (cache-busted) ===== -->
+    <link rel="icon" href="/favicon.ico?v=1" sizes="any" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=1" />
+    <link rel="manifest" href="/site.webmanifest?v=1" />
 
-    <!-- ====== OPTIONAL: RESUME LINK HANDLE ====== -->
-    <!-- Put your PDF in /public as /Ana_McCullagh_Resume.pdf -->
+    <!-- Optional résumé handle (put PDF in /public) -->
     <link rel="resume" href="/Ana_McCullagh_Resume.pdf" />
 
-    <!-- ====== SITEMAP/ROBOTS (when deployed) ====== -->
-    <!-- Keep these URLs valid on production -->
+    <!-- Optional: sitemap/robots already served from /public -->
     <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
     <link rel="robots" href="/robots.txt" />
 
-    <!-- ====== STRUCTURED DATA (JSON-LD) ====== -->
-    <!-- ✍️ EDIT: LinkedIn/GitHub URLs -->
+    <!-- ===== JSON-LD (update LinkedIn/GitHub when ready) ===== -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -70,7 +54,7 @@
       "name": "Ana McCullagh",
       "jobTitle": "Software Engineer",
       "description": "Back-end, systems & security. Trilingual communicator (EN/PT/ES).",
-      "url": "https://anamccullagh.com/",
+      "url": "https://ana-portfolio-chi.vercel.app/",
       "email": "mailto:me@anamccullagh.com",
       "sameAs": [
         "https://www.linkedin.com/in/SEU-LINKEDIN",
@@ -80,16 +64,11 @@
     }
     </script>
   </head>
-
   <body>
-    <noscript>
-      This site runs best with JavaScript enabled. Please enable it to view the portfolio.
-    </noscript>
-
+    <noscript>This site runs best with JavaScript enabled.</noscript>
     <div id="root"></div>
-
-    <!-- Vite entry -->
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
+
 
