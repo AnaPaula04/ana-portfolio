@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- ====== BASIC ====== -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- ✍️ EDIT: Title & Description -->
+    <title>Ana McCullagh — Software Engineer (Back End)</title>
+    <meta
+      name="description"
+      content="Ana McCullagh — Software Engineer focused on back end, systems and security. Portfolio, projects, résumé, and contact."
+    />
+
+    <!-- Robots / Indexing -->
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#0b1220" />
+
+    <!-- Canonical -->
+    <!-- ✍️ EDIT: your live domain once deployed -->
+    <link rel="canonical" href="https://anamccullagh.com/" />
+
+    <!-- ====== MULTI-LANGUAGE SEO ====== -->
+    <!-- ✍️ EDIT: keep en as default; set your real URLs for pt/es -->
+    <link rel="alternate" href="https://anamccullagh.com/" hreflang="en" />
+    <link rel="alternate" href="https://anamccullagh.com/pt/" hreflang="pt-BR" />
+    <link rel="alternate" href="https://anamccullagh.com/es/" hreflang="es" />
+    <link rel="alternate" href="https://anamccullagh.com/" hreflang="x-default" />
+
+    <!-- ====== OPEN GRAPH (LinkedIn, Slack, etc.) ====== -->
+    <!-- ✍️ EDIT: og:image path -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Ana McCullagh" />
+    <meta property="og:title" content="Ana McCullagh — Software Engineer (Back End)" />
+    <meta property="og:description" content="Scalable, secure, user-focused back-end systems." />
+    <meta property="og:url" content="https://anamccullagh.com/" />
+    <meta property="og:image" content="https://anamccullagh.com/og-image.png" />
+    <meta property="og:image:alt" content="Ana McCullagh — Portfolio preview" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <!-- ====== TWITTER CARD ====== -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Ana McCullagh — Software Engineer (Back End)" />
+    <meta name="twitter:description" content="Scalable, secure, user-focused back-end systems." />
+    <meta name="twitter:image" content="https://anamccullagh.com/og-image.png" />
+
+    <!-- ====== FAVICONS ====== -->
+    <!-- Place your icons in /public for Vite -->
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <!-- ====== OPTIONAL: RESUME LINK HANDLE ====== -->
+    <!-- Put your PDF in /public as /Ana_McCullagh_Resume.pdf -->
+    <link rel="resume" href="/Ana_McCullagh_Resume.pdf" />
+
+    <!-- ====== SITEMAP/ROBOTS (when deployed) ====== -->
+    <!-- Keep these URLs valid on production -->
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
+    <link rel="robots" href="/robots.txt" />
+
+    <!-- ====== STRUCTURED DATA (JSON-LD) ====== -->
+    <!-- ✍️ EDIT: LinkedIn/GitHub URLs -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Ana McCullagh",
+      "jobTitle": "Software Engineer",
+      "description": "Back-end, systems & security. Trilingual communicator (EN/PT/ES).",
+      "url": "https://anamccullagh.com/",
+      "email": "mailto:me@anamccullagh.com",
+      "sameAs": [
+        "https://www.linkedin.com/in/SEU-LINKEDIN",
+        "https://github.com/SEU-GITHUB"
+      ],
+      "knowsLanguage": ["en", "pt-BR", "es"]
+    }
+    </script>
+  </head>
+
+  <body>
+    <noscript>
+      This site runs best with JavaScript enabled. Please enable it to view the portfolio.
+    </noscript>
+
+    <div id="root"></div>
+
+    <!-- Vite entry -->
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
+

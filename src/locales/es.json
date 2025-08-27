@@ -1,0 +1,19 @@
+{
+  "nav": { "home": "Inicio", "projects": "Proyectos", "about": "Sobre mí", "contact": "Contacto" },
+  "hero": {
+    "title": "Ingeniería de Software | Back-End, Sistemas y Seguridad",
+    "subtitle": "Construyo sistemas de back-end escalables, seguros y centrados en el usuario."
+  },
+  "cta": { "viewProjects": "Ver proyectos", "downloadResume": "Descargar CV", "contactMe": "Contáctame" },
+  "home": {
+    "welcome": "¡Bienvenida/o!",
+    "intro": "Soy Ana McCullagh, estudiante de CS (IT) enfocada en back-end, bases de datos y ciberseguridad. Presidenta de SHPE-NEIU con base en Periodismo y RRPP.",
+    "featured": "Proyectos Destacados"
+  },
+  "about": {
+    "title": "Sobre mí",
+    "body": "Combino ingeniería con comunicación clara y liderazgo. Multilingüe (ES/EN/PT), aprendiendo francés."
+  },
+  "contact": { "title": "Contacto", "body": "Conectemos por LinkedIn o envíame un correo." },
+  "projects": { "title": "Proyectos", "empty": "Repositorios pronto…" }
+}
